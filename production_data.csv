@@ -61,3 +61,4 @@ ID,Date,Department,Production,Prod_Unit,Cutting,Cut_Unit,Net_Damage_RE,Damage_Gr
 61,2026-11-27,Extruding MoNo,1560.68,kg,0.0,kg,126.0,grade_C,kg,25.0,23.0,"M02 Break down=3time
 M03 Break down=1time
 အပျက်အစီးများပါသည်။",2026-11-28 11:45:52
+62,2026-11-27,Mending-1,2044.0,pcs,50.0,pcs,112.0,grade_C,pcs,89.0,76.0,,2026-11-29 01:27:58
