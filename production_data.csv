@@ -85,3 +85,6 @@ M03 Filament Change         =1Time",2026-12-01 04:04:51
 80,2026-12-02,Mending-1,2044.0,pcs,78.0,pcs,136.0,grade_C,pcs,89.0,82.0,,2026-12-03 06:40:10
 81,2026-12-02,Scouting RE,865.0,pcs,0.0,kg,689.0,grade_B,pcs,8.0,8.0,,2026-12-03 07:29:32
 82,2026-12-01,Extruding MoNo,3547.21,kg,0.0,kg,85.0,grade_C,kg,25.0,25.0,,2026-12-03 11:06:30
+83,2026-12-02,Extruding MoNo,2661.52,kg,0.0,kg,127.5,grade_C,kg,27.0,26.0,"winding NCR
+M03 Machine Break down =1time
+",2026-12-03 11:22:05
