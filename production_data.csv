@@ -95,3 +95,6 @@ M03 Machine Break down =1time
 88,2026-12-05,Scouting RE,200.0,pcs,0.0,kg,177.0,grade_B,pcs,9.0,9.0,,2026-12-07 06:55:16
 89,2026-12-05,Scouring,6.0,pot,0.0,kg,0.0,grade_B,pot,24.0,12.0,,2026-12-07 06:57:06
 90,2026-12-05,Extruding MoNo,2308.29,kg,0.0,kg,85.0,grade_C,kg,24.0,23.0,,2026-12-07 07:22:58
+91,2026-12-06,Extruding MoNo,2283.3,kg,0.0,kg,126.0,grade_C,kg,13.0,13.0,"M02 Machine breakdown=3 Time
+M03 Machine breakdown=1Time
+အပျက်များ",2026-12-07 07:27:51
